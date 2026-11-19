@@ -1,0 +1,3 @@
+target/
+src/main/resources/conn.properties
+db.env
