@@ -26,6 +26,10 @@ public class Pacient {
     private String telephone;
     private String email;
 
+    // Constructor buit: el fa servir LectorXML (new Pacient()) i després omple els camps amb els setters.
+    public Pacient() {
+    }
+
     // Constructor sense id: per als pacients llegits de l'XML, que encara no són a la BD.
     public Pacient(String givenName, String familyName, String dni, LocalDate birthDate,
                    String gender, String address, String city, String postalCode,

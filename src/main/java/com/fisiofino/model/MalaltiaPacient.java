@@ -16,6 +16,10 @@ public class MalaltiaPacient {
     private String status;
     private String treatment;
 
+    // Constructor buit: el fa servir LectorXML (new MalaltiaPacient()) i després omple els camps amb els setters.
+    public MalaltiaPacient() {
+    }
+
     public MalaltiaPacient(String dniPacient, String code, String name,
                            String status, String treatment) {
         this.dniPacient = dniPacient;
