@@ -47,9 +47,8 @@ public class Pacient {
     public Pacient(int idPatient, String givenName, String familyName, String dni,
                    LocalDate birthDate, String gender, String address, String city,
                    String postalCode, String country, String telephone, String email) {
-        
         this(givenName, familyName, dni, birthDate, gender, address, city,
-            postalCode, country, telephone, email);
+                postalCode, country, telephone, email);
         this.idPatient = idPatient;
     }
 
@@ -99,6 +98,54 @@ public class Pacient {
 
     public String getEmail() {
         return email;
+    }
+
+    public void setIdPatient(int idPatient) {
+        this.idPatient = idPatient;
+    }
+
+    public void setGivenName(String givenName) {
+        this.givenName = givenName;
+    }
+
+    public void setFamilyName(String familyName) {
+        this.familyName = familyName;
+    }
+
+    public void setDni(String dni) {
+        this.dni = dni;
+    }
+
+    public void setBirthDate(LocalDate birthDate) {
+        this.birthDate = birthDate;
+    }
+
+    public void setGender(String gender) {
+        this.gender = gender;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    public void setCity(String city) {
+        this.city = city;
+    }
+
+    public void setPostalCode(String postalCode) {
+        this.postalCode = postalCode;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
+    }
+
+    public void setTelephone(String telephone) {
+        this.telephone = telephone;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     @Override

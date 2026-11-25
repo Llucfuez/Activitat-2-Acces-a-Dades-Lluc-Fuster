@@ -1,10 +1,18 @@
 package com.fisiofino.model;
 
+/*
+ * Model: representa una malaltia d'un pacient concret.
+ * Uneix informació de les taules disease (codi i nom) i patient_disease (estat i tractament),
+ * i guarda el DNI/NIE del pacient al qual pertany.
+ *
+ * Igual que Pacient, és una classe de dades simple: atributs, constructor, getters i toString.
+ */
+
 public class MalaltiaPacient {
 
     private String dniPacient;
-    private String code;     
-    private String name;      
+    private String code;      // codi SNOMED de la malaltia
+    private String name;      // nom de la malaltia
     private String status;
     private String treatment;
 
@@ -35,6 +43,26 @@ public class MalaltiaPacient {
 
     public String getName() {
         return name;
+    }
+
+    public void setTreatment(String treatment) {
+        this.treatment = treatment;
+    }
+
+    public void setDniPacient(String dniPacient) {
+        this.dniPacient = dniPacient;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
+    }
+
+    public void setCode(String code) {
+        this.code = code;
+    }
+
+    public void setName(String name) {
+        this.name = name;
     }
 
     @Override
